@@ -1,5 +1,5 @@
 **Game Developers Beware:** Trying Xen might cause you to never use XNA without it!
-# What's Xen?
+### What's Xen?
 The Xen Framework is a set of libraries that provides and extends XNA 4.0 functionality to make game development easier and faster while producing clean, maintainable code. Xen frees you up to spend more time building your game.
 
 Xen currently provides 3 libraries to help you write your game _**quickly**_, _**cleanly**_, and _**garbage-free**_ for multiple platforms (PC, Xbox, Phone, and Web)
@@ -39,11 +39,11 @@ There are 5 main goals to Xen, which work against each other (e.g. performance v
  * Use the same code for multiple platforms (PC, Xbox, Phone, Web)
  * Preserve Xen performance across platforms
 
-# Why Should I Use It?
+### Why Should I Use It?
 It's **FREE**, **EASY-TO-USE**, and it makes your programming **FASTER** and **BETTER**!
 
-# How Do I Use It?
+### How Do I Use It?
 Download the [Xen Initial Release (Beta Update 1)](https://xnaxen.codeplex.com/releases/view/61493) and check out our [Documentation](https://xnaxen.codeplex.com/documentation) for information.
 
-# Where Can I Get It?
+### Where Can I Get It?
 [Xen Initial Release (Beta Update 1)](https://xnaxen.codeplex.com/releases/view/61493)!
